@@ -247,11 +247,6 @@ collections:
 
 # These settings control how pages and collections are included in the site
 defaults:
-  # Keep the research notebook out of the public sitemap.
-  - scope:
-      path: "ov3dlab-r7k9m2"
-    values:
-      sitemap: false
   # _posts
   - scope:
       path: ""
