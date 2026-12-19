@@ -30,7 +30,7 @@ python3 -m http.server 8080
 
 ## Deployment
 
-Keep this directory at `ov3dlab-r7k9m2/` in the existing GitHub Pages publishing branch. These files have no Jekyll front matter and are copied as static assets. The root website, Jekyll configuration, and existing workflows are unchanged.
+Keep this directory at `ov3dlab-r7k9m2/` in the existing GitHub Pages publishing branch. These files have no Jekyll front matter and are copied as static assets. The existing root website and workflows remain intact. A scoped `sitemap: false` default in `_config.yml` excludes this notebook directory from the generated sitemap. The app also has a `noindex,nofollow` tag and no homepage navigation entry. These measures reduce discoverability; they do not provide authentication.
 
 ## Evaluation semantics
 
