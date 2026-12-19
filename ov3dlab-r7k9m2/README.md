@@ -1,6 +1,6 @@
-# OVLab
+# ov3dlab
 
-A buildless research notebook for indoor Online Open-Vocabulary 3D Instance Segmentation, based on RGB-D and pose. Hosted alongside the existing academic website at `/ovlab/`.
+A buildless research notebook for indoor Online Open-Vocabulary 3D Instance Segmentation, based on RGB-D and pose. Hosted alongside the existing academic website at `/ov3dlab-r7k9m2/`.
 
 ## Features
 
@@ -30,7 +30,7 @@ python3 -m http.server 8080
 
 ## Deployment
 
-Keep this directory at `ovlab/` in the existing GitHub Pages publishing branch. These files have no Jekyll front matter and are copied as static assets. The root website, Jekyll configuration, and existing workflows are unchanged.
+Keep this directory at `ov3dlab-r7k9m2/` in the existing GitHub Pages publishing branch. These files have no Jekyll front matter and are copied as static assets. The root website, Jekyll configuration, and existing workflows are unchanged.
 
 ## Evaluation semantics
 
@@ -41,8 +41,8 @@ Rows align only when dataset, split, protocol, scene, object, frame, reach, reac
 ## Validation
 
 ```sh
-node --test ovlab/tests/model.test.mjs
-node --check ovlab/app.mjs
+node --test ov3dlab-r7k9m2/tests/model.test.mjs
+node --check ov3dlab-r7k9m2/app.mjs
 ```
 
 The model tests cover JSON round trips, missing versus zero values, zero denominators, protocol separation, repeated observations, derived dashboard counts, relationship cleanup, search, and safe exports. Browser QA additionally covers experiment and observation creation, status updates, reload persistence, combined filters, and JSON download/restore.
