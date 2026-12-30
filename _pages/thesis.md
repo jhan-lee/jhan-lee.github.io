@@ -10,7 +10,7 @@ hide_title: true
 
 Thesis for the degree of Master of Science
 
-# A Query-Free Approach to 3D Instance Recognition<br>Using Vision-Language Models
+# A Query-Free Approach to 3D Instance Segmentation<br>Using Vision-Language Models
 
 **Jeonghan Lee**  
 Department of Information Convergence Engineering  
@@ -23,13 +23,15 @@ Pusan National University
 
 ## Overview
 
-Existing open-vocabulary 3D recognition methods can recognize object categories beyond those defined during training, but often still require users to specify target classes in advance at inference time. This thesis investigates open-ended 3D recognition for inferring the semantic identities of 3D instances without predefined class queries. The proposed approach leverages visual and semantic information from vision-language models together with 3D instance representations to perform instance-level recognition. Experiments on indoor 3D datasets evaluate the recognition performance and applicability of the proposed approach under diverse conditions.
+Existing open-vocabulary 3D instance segmentation methods can recognize categories beyond a closed training set, but they still require class queries at inference time. This thesis presents OpenPocket3D, a training-free framework that reuses precomputed 3D instance masks and language-aligned features from frozen open-vocabulary backbones. Without a user-specified class query, the method builds a compact pocket vocabulary for each instance from vision-language candidates and assigns a class by semantic and geometric matching. On ScanNet200, OpenPocket3D reaches 21.5 AP in 472.17 seconds per scene.
 {: style="text-indent: 0.75em"}
 
 ## Research
 
-Content will be updated.
+OpenPocket3D assigns a class to each 3D instance in three steps.
+
+- **Candidate Localization.** For each instance, high-visibility views are selected, and a vision-language model proposes candidate class names.
+- **Pocket Vocabulary Scoring.** Candidates whose relative attention agrees with the projected 3D mask are kept as an instance-wise pocket vocabulary, then scored by semantic similarity and geometric consistency.
+- **Class Assignment.** The semantic and geometric scores are combined, and the highest-scoring class is assigned to the instance.
 
 ## Publications
-
-Content will be updated.
