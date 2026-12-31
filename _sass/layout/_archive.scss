@@ -192,6 +192,20 @@
   .project__contribution {
     @extend %filled-circle-bullet-item;
   }
+
+  .project__images {
+    display: flex;
+    justify-content: center;
+    gap: 0.5em;
+    width: 90%;
+    margin: 0.75em auto 0;
+
+    img {
+      width: calc(50% - 0.25em);
+      height: auto;
+      border: 1px solid #000;
+    }
+  }
 }
 
 .archive__item--publication:hover .archive__item-title {

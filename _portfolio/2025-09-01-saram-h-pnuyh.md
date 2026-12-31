@@ -6,4 +6,7 @@ date: 2025-09-01
 organization: "Pusan National University Yangsan Hospital"
 org_abbr: "PNUYH"
 contribution: "Bleeding Tracking Algorithm Development, ROS2 Perception Extension, Dataset Curation"
+images:
+  - saram_0.jpg
+  - saram_1.jpg
 ---

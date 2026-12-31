@@ -33,3 +33,10 @@
 {% if post.contribution != blank %}
 <p class="project__contribution"><strong>Contribution:</strong> {{ post.contribution }}</p>
 {% endif %}
+{% if post.images %}
+<div class="project__images">
+  {% for image in post.images %}
+    <img src="{{ image | prepend: '/images/' | relative_url }}" alt="{{ post.title }}">
+  {% endfor %}
+</div>
+{% endif %}
