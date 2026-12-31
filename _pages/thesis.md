@@ -35,3 +35,7 @@ OpenPocket3D assigns a class to each 3D instance in three steps.
 - **Class Assignment.** The semantic and geometric scores are combined, and the highest-scoring class is assigned to the instance.
 
 ## Publications
+
+[A Query-Free 3D Instance Recognition Pipeline Based on Image Tagging](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003425645)  
+**Jeonghan Lee** and Sangryul Jeon  
+*Smart Media Journal*, vol. 15, no. 12, pp. 87–94, Dec. 2026

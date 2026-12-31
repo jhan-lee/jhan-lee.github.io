@@ -8,7 +8,8 @@ venue_type: journal
 venue: 'Smart Media Journal'
 volume: '15'
 number: '12'
-status: 'Accepted for publication'
-citation: 'Jeonghan Lee and Sangryul Jeon, &quot;A Query-Free 3D Instance Recognition Pipeline Based on Image Tagging,&quot; Smart Media Journal, vol. 15, no. 12, Dec. 2026. (Accepted for publication)'
+pages: '87–94'
+paperurl: 'https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003425645'
+citation: 'Jeonghan Lee and Sangryul Jeon, &quot;A Query-Free 3D Instance Recognition Pipeline Based on Image Tagging,&quot; Smart Media Journal, vol. 15, no. 12, pp. 87–94, Dec. 2026.'
 pub_category: domestic
 ---
